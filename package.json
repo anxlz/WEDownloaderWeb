@@ -1,0 +1,13 @@
+{
+  "name": "we-downloader-web",
+  "version": "1.0.0",
+  "description": "WE Downloader - Wallpaper Engine Workshop Previewer",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve public",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}
